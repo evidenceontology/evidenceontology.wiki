@@ -1,5 +1,10 @@
 # Template for requesting a new term
-To increase the chances of your term being accepted into the ontology more quickly, please suggest the following things in your term request.
+
+### Purpose of this document
+
+**This document contains general guidelines used by EO developers for standardizing term development.** Biocurators, ontologists, database managers, and anyone else wishing to create new EO terms are encouraged to consider the points below. Although you are _not_ required to follow our template for new term requests, doing so will increase the likelihood and speed of your term being added to EO.
+
+## Points to consider regarding new term requests
 
 1. **Succinct term name (label) in the form of evidence**, for example "microscopy evidence" or "motif discovery evidence". Many EO experimental evidence types can be thought of as recorded information _derived from_ a process (e.g. performing an assay) that _has inputs_ of various components (e.g. machines, instruments, reagents, samples) and _has outputs_ of various data types (e.g. images, tables, figures). 
 
@@ -12,3 +17,5 @@ To increase the chances of your term being accepted into the ontology more quick
 3. **Suggest a parent term, either existing or new**. As you are researching your term's definition, make a note of its most appropriate parent term. In general, EO is trying to follow a single inheritance hierarchy, where each term has one parent. If you feel that more parents are appropriate or necessary, then note this and we can create appropriate logical definitions to allow for inferring these relationships.
 
 4. **Provide a reference for the definition, preferably in the form of a PubMed ID**. Preferred references are papers that are free (i.e. no paywall) and easy to access for most people.
+
+5. **Additional information can be shared.** Writing clear, detailed, succinct definitions requires full knowledge of a subject. There are many types of additional information that can help us write better definitions & comments and clarify subtleties in meaning, such as: additional references or hyperlinks to articles, personal notes on curatorial usage of experimental or computational techniques, and knowledge about EO term use by another ontology, database, or other resource.
