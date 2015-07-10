@@ -18,4 +18,9 @@
 
 4. **Provide a reference for the definition, preferably in the form of a PubMed ID**. Preferred references are papers that are free (i.e. no paywall) and easy to access for most people.
 
-5. **Additional information can be shared.** Writing clear, detailed, succinct definitions requires full knowledge of a subject. There are many types of additional information that can help us write better definitions & comments and clarify subtleties in meaning, such as: additional references or hyperlinks to articles, personal notes on curatorial usage of experimental or computational techniques, and knowledge about EO term use by another ontology, database, or other resource.
+5. **Additional information can be shared.** Writing clear, detailed, succinct definitions requires full knowledge of a subject. There are many types of additional information that can help us write better definitions & comments and clarify subtleties in meaning. These include:
+ * additional references or hyperlinks to articles
+ * personal notes on EO term use in curation
+ * examples of EO terms in use by other resources
+ * personal notes about the techniques (experimental or computational) described by a requested term
+ * knowledge about terms similar to EO terms at other ontologies, databases, and other resources
