@@ -6,7 +6,7 @@ EO was originally created around the year 2000 to support gene product annotatio
 
 ***
 
-For **advice on requesting new terms**, please see the **[new term request how to](https://github.com/evidenceontology/evidenceontology/wiki/New-term-request-template)** on our wiki.
+For **advice on requesting new terms**, please see the **[new term request how to](https://github.com/evidenceontology/evidenceontology/wiki/New-term-request-how-to)** wiki page.
 
 For **further information** visit the **[Evidence Ontology website](http://www.evidenceontology.org/)**.
 
