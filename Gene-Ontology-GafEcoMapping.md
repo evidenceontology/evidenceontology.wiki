@@ -20,7 +20,9 @@ For example an `IEA` supported by [`GO_REF:0000002`](http://www.geneontology.org
 
 ## GAF ECO Mapping Derived
 
-The GAF ECO Mapping Derived file is automatically created based on the main mapping file and the hierarchical structure of ECO. All ECO terms that are descendants of a `Default` term adopt the GO_REF from that term.
+This file contains mappings of specific ECO terms to more general GO evidence codes. It is automatically generated based on the annotation property "has GO evidence code" that is attached to each ECO term. Values for "has GO evidence code" were initially populated based on equivalence mappings of ECO high level terms to GO evidence codes (from http://purl.obolibrary.org/obo/eco/gaf-eco-mapping.txt) followed by propagation of those GO evidence codes to the corresponding ECO child terms. 
+Currently, this field is populated as part of the term creation and curation process. Child ECO terms may or may not be mapped to the same GO evidence code as their parents. See PMID:34986598 for more details on this system.
+The lines that contain "Default" in the third column are ECO terms with equivalent mappings to GO evidence codes from http://purl.obolibrary.org/obo/eco/gaf-eco-mapping.txt.
 
 The derived mapping file has three columns:
 1. ECO ID
