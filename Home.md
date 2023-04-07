@@ -58,6 +58,6 @@ Selected publications:
 
 **FUNDING ACKNOWLEDGEMENT**
 
-This material (the ontology & related resources) is based upon work supported by the **National Science Foundation Division of Biological Infrastructure** under **[Award Number 1458400](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1458400)** to Dr. Michelle Giglio, Principal Investigator (PI). Dr. Marcus Chibucos served as PI before that.
+This work was previously supported by the **National Science Foundation Division of Biological Infrastructure** under **[Award Number 1458400](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1458400)** to Dr. Michelle Giglio, Principal Investigator (PI). Dr. Marcus Chibucos served as PI before that.
 
 Prior development was supported in part by **National Institutes of Health/National Institute of General Medical Sciences** under **[Grant Number 2R01GM089636](https://projectreporter.nih.gov/project_info_description.cfm?aid=8579651&icde=0)** and by **[Dr. Owen White](http://www.medschool.umaryland.edu/profiles/White-Owen/)**.
