@@ -2,7 +2,7 @@
 
 If you use ECO in your work, **please consider citing ECO**. We appreciate the attribution.
 
-**Please cite our most recent paper, PMID 30407590**: [Giglio M, Tauber R, Nadendla S, Munro J, Olley D, Ball S, Mitraka E, Schriml LM, Gaudet P, Hobbs ET, Erill I, Siegele DA, Hu JC, Mungall C, and Chibucos MC. (2018) **ECO, the Evidence & Conclusion Ontology: community standard for evidence information**. _Nucleic Acids Research_. **gky1036**.](https://doi.org/10.1093/nar/gky1036)
+**Please cite our most recent paper PMID:34986598**: [Nadendla S, Jackson R, Munro J, Quaglia F, Mészáros B, Olley D, Hobbs ET, Goralski SM, Chibucos M, Mungall CJ, Tosatto SCE, Erill I, Giglio MG. ECO: the **Evidence and Conclusion Ontology, an update for 2022**. _Nucleic Acids Res_. 2022 Jan 7;50(D1):D1515-D1521. doi: 10.1093/nar/gkab1025. PMID:34986598; PMCID:PMC8728134.](https://pubmed.ncbi.nlm.nih.gov/34986598/)
 
 Follow **[@ecoontology on Twitter](https://twitter.com/ecoontology)** and check out the **[ECO website evidenceontology.org](http://www.evidenceontology.org)**.
 
@@ -38,9 +38,11 @@ ECO is released into the public domain under **CC0 1.0 Universal (CC0 1.0)**. An
 
 **PUBLICATIONS ABOUT ECO**
 
-**Please cite PMID 30407590**: [Giglio M, Tauber R, Nadendla S, Munro J, Olley D, Ball S, Mitraka E, Schriml LM, Gaudet P, Hobbs ET, Erill I, Siegele DA, Hu JC, Mungall C, and Chibucos MC. (2018) **ECO, the Evidence & Conclusion Ontology: community standard for evidence information**. _Nucleic Acids Research_. **gky1036**.](https://doi.org/10.1093/nar/gky1036)
+**Please cite PMID:34986598**: [Nadendla S, Jackson R, Munro J, Quaglia F, Mészáros B, Olley D, Hobbs ET, Goralski SM, Chibucos M, Mungall CJ, Tosatto SCE, Erill I, Giglio MG. ECO: the **Evidence and Conclusion Ontology, an update for 2022**. _Nucleic Acids Res_. 2022 Jan 7;50(D1):D1515-D1521. doi: 10.1093/nar/gkab1025. PMID:34986598; PMCID:PMC8728134.](https://pubmed.ncbi.nlm.nih.gov/34986598/)
 
 Selected publications:
+
+[Nadendla S, Jackson R, Munro J, Quaglia F, Mészáros B, Olley D, Hobbs ET, Goralski SM, Chibucos M, Mungall CJ, Tosatto SCE, Erill I, Giglio MG. ECO: the **Evidence and Conclusion Ontology, an update for 2022**. _Nucleic Acids Res_. 2022 Jan 7;50(D1):D1515-D1521. doi: 10.1093/nar/gkab1025. PMID:34986598; PMCID:PMC8728134.](https://pubmed.ncbi.nlm.nih.gov/34986598/)
 
 [Giglio M, Tauber R, Nadendla S, Munro J, Olley D, Ball S, Mitraka E, Schriml LM, Gaudet P, Hobbs ET, Erill I, Siegele DA, Hu JC, Mungall C, and Chibucos MC. (2018) **ECO, the Evidence & Conclusion Ontology: community standard for evidence information**. _Nucleic Acids Research_. **gky1036**.](https://doi.org/10.1093/nar/gky1036)
 
