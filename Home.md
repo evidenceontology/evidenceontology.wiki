@@ -1,6 +1,6 @@
 **_ECO is free for all to use without restriction: see **CC0** information below._**
 
-If you use ECO in your work, **please consider citing ECO**. We appreciate the attribution.
+If you use ECO in your work, **please cite ECO**. We appreciate the attribution.
 
 **Please cite our most recent paper PMID:34986598**: [Nadendla S, Jackson R, Munro J, Quaglia F, Mészáros B, Olley D, Hobbs ET, Goralski SM, Chibucos M, Mungall CJ, Tosatto SCE, Erill I, Giglio MG. ECO: the **Evidence and Conclusion Ontology, an update for 2022**. _Nucleic Acids Res_. 2022 Jan 7;50(D1):D1515-D1521. doi: 10.1093/nar/gkab1025. PMID:34986598; PMCID:PMC8728134.](https://pubmed.ncbi.nlm.nih.gov/34986598/)
 
