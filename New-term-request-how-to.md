@@ -14,13 +14,11 @@
 
    [**Please help us refine ECO**: if you encounter a problem with a particular existing term label, definition, or position within the ontology, create an issue on our GitHub site. It's never a bad idea to search issues first to see if there is an existing one or a related one that you can add to or refer to.]
 
-3. **Suggest a parent term, either existing or new**. As you are researching your term's definition, make a note of its most appropriate parent term. In general, ECO is trying to follow a single inheritance hierarchy, where each term has one parent. If you feel that more parents are appropriate or necessary, then note this and we can create appropriate logical definitions to allow for inferring these relationships.
+3. **Suggest a parent term, either existing or new**. As you are researching your term's definition, make a note of its most appropriate parent term. In general, ECO is trying to follow a single asserted inheritance hierarchy, where each term has one asserted parent, but may have additional inferred parents derived from logical axioms attached to the term. If you feel that your new term should have more than one parent, note this in your request and we can create appropriate logical axioms to allow for inferring these relationships.
 
-4. **Provide a reference for the definition, preferably in the form of a PubMed ID**. Preferred references are papers that are free (i.e. no paywall) and easy to access for most people.
+4. **Provide a reference for the source of the definition.** Papers in the form of a PubMed ID are excellent references for definitions, but additional types of sources can also be used including authoritative web resources (e.g. Wikipedia), books, or individuals.
 
-5. **Additional information can be shared.** Writing clear, detailed, succinct definitions requires full knowledge of a subject. There are many types of additional information that can help us write better definitions & comments and clarify subtleties in meaning. These include:
- * additional references or hyperlinks to articles
- * personal notes on ECO term use in curation
- * examples of ECO terms in use by other resources
- * personal notes about the techniques (experimental or computational) described by a requested term
- * knowledge about terms similar to ECO terms at other ontologies, databases, and other resources
+5. **Additional information can be shared.** 
+ * additional references or hyperlinks
+ * additional notes on scope of the term in the comments field
+ * usage examples
