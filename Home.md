@@ -20,10 +20,6 @@ ECO was originally created around the year 2000 to support [Gene Ontology (GO)](
 
 If you want to **help grow ECO for your own project** please contact us via the **GitHub Issue tracker**. If you are new to ECO, please take a look at our **[Guidelines for New Term Requests](https://evidenceontology.org/submit_term_request/)** on the ECO website or on the **[ECO GitHub wiki](https://github.com/evidenceontology/evidenceontology/wiki/New-term-request-how-to)**... and thanks! 
 
-*****When you contribute your knowledge to ECO, everyone benefits.*****
-
-For **advice on requesting new terms**, please see the **[ECO GitHub wiki](https://github.com/evidenceontology/evidenceontology/wiki/New-term-request-how-to)**.
-
 For **information about editing & releases**, please see the **[GitHub editors README file](https://github.com/evidenceontology/evidenceontology/blob/master/src/ontology/README-editors.md)**.
 
 For **further information** including history, detailed discussion of evidence, and a complete bibliography, please visit the **[Evidence & Conclusion Ontology website](http://www.evidenceontology.org/)**.
